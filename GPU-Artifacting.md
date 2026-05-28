@@ -1,5 +1,3 @@
-# GPU Artifacting
-
 GPU artifacting is caused (generally) by one of four issues:
 1. Corrupt driver, or other software issue
 2. GPU/motherboard misalignment
