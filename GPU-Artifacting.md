@@ -93,6 +93,8 @@ You can close nvidiaProfileInspector when done exporting.
 
 <br>
 
+You should now be in safe mode. There should be a DDU icon on your desktop after installing it earlier, so use this to open DDU
+
 ### Run DDU and clean GPU Drivers
 
 <strong>1.</strong> Ignore the first-run warning. Press 'OK'
