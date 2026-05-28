@@ -23,7 +23,7 @@ This guide covers the following:
   https://www.techpowerup.com/download/display-driver-uninstaller-ddu/
  2. Download the latest NVIDIA game ready driver (or equivalent AMD driver). Don't install this yet.   
   https://www.nvidia.com/en-us/geforce/drivers/
- 3. Download and unzip NVDIA Profile inspector (or AMD equivalent)  
+ 3. Download and unzip NVIDIA Profile inspector (or AMD equivalent)  
   https://github.com/Orbmu2k/nvidiaProfileInspector/releases/download/v3.0.1.13/nvidiaProfileInspector.zip
 
 ### Backup NVIDIA Settings
