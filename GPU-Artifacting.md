@@ -26,9 +26,7 @@ This guide covers the following:
  3. Download and unzip NVIDA Profile inspector (or AMD equivalent)  
   https://github.com/Orbmu2k/nvidiaProfileInspector/releases/download/v3.0.1.13/nvidiaProfileInspector.zip
 
-### Process
-
-#### Backup NVIDIA Settings
+### Backup NVIDIA Settings
 
 <strong>1.</strong> Open 'nvidiaProfileInspector.exe' from your downloads, or wherever you unzipped it. 
 
@@ -51,7 +49,7 @@ You can close nvidiaProfileInspector when done exporting.
 
 <br>
 
-#### Boot into Safe Mode
+### Boot into Safe Mode
 
 <strong>1.</strong> Start holding 'Shift', then restart your computer from the start menu. Keep holding shift until you see the menu from 'Step 2'
 ||
@@ -95,7 +93,7 @@ You can close nvidiaProfileInspector when done exporting.
 
 <br>
 
-#### Run DDU and clean GPU Drivers
+### Run DDU and clean GPU Drivers
 
 <strong>1.</strong> Ignore the first-run warning. Press 'OK'
 
@@ -123,7 +121,7 @@ You can close nvidiaProfileInspector when done exporting.
 
 <br>
 
-#### Re-install Drivers
+### Re-install Drivers
 
 Get back to regular ol' windows (no safe mode), and run the game ready NVIDIA driver that you downloaded earlier, or equivalent AMD driver. Make sure to select "Custom" when prompted, and opt for a clean install.
 
